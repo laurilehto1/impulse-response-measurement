@@ -38,6 +38,16 @@ kaytava_pallo_mikki = [
     "aanet/aanitys/11-Käytävä Ilmapallo Pos 2-261119_1546.wav",
 ]
 
+u249_sweep_puhelin = [
+    "aanet/aanitys/puhelin/Sinisweep u249, puhelin 1.wav",
+    "aanet/aanitys/puhelin/Sinisweep u249, puhelin 2.wav",
+    "aanet/aanitys/puhelin/Sinisweep u249, puhelin 3.wav",
+]
+kaytava_sweep_puhelin = [
+    "aanet/aanitys/puhelin/Sini käytävä puhelin 1.wav",
+    "aanet/aanitys/puhelin/Sini käytävä 2.wav",
+]
+
 kaanteissuodin = np.load("sweep/käänteissuodin.npy")
 
 
@@ -83,6 +93,8 @@ def paras_vaste(aanet, onko_sweep):
     for aani in aanet:
         vaste = vasteet_lasku(aani, onko_sweep)
         inr = inpulssi_kohina_suhde(vaste)
+
+        print(aani, round(inr, 1), "dB")
         if inr > paras_INR:
             paras_INR = inr
             paras = vaste
@@ -97,6 +109,17 @@ def laske_spektri(vaste, taajuudet):
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 u249_sweep_mikki_vaste = paras_vaste(u249_sweep_mikki, True)
 kaytava_sweep_mikki_vaste = paras_vaste(kaytava_sweep_mikki, True)
 
@@ -105,6 +128,9 @@ kaytava_pallo_puhelin_vaste = paras_vaste(kaytava_pallo_puhelin, False)
 
 u249_pallo_mikki_vaste = paras_vaste(u249_pallo_mikki, False)
 kaytava_pallo_mikki_vaste = paras_vaste(kaytava_pallo_mikki, False)
+
+u249_sweep_puhelin_vaste = paras_vaste(u249_sweep_puhelin, True)
+kaytava_sweep_puhelin_vaste = paras_vaste(kaytava_sweep_puhelin, True)
 
 
 # impulssivasteet desibeleinä
@@ -140,7 +166,8 @@ fig.savefig("kuvat/impulssivasteet.png", dpi=150)
 
 
 #taajuussisältö
-# 500 taajuutta väliltä 20 Hz - 20 kHz logaritmisesti
+# 500 taajuutta väliltä 20 Hz - 20 kHz logaritmisesti 
+# ei ny tiiä miltä 500 näyttää et voi muuttaa jos saatais se taajuussisältö laskettua
 taajuudet = np.logspace(np.log10(20), np.log10(20000), 500)
 
 fig, akselit = plt.subplots(2, 1, figsize=(8, 7), sharex=True, sharey=True)
