@@ -102,23 +102,6 @@ def paras_vaste(aanet, onko_sweep):
     return paras
 
 
-def laske_spektri(vaste, taajuudet):
-   # palauttaa pelkkiä nollia, yksi jokaiselle taajuudelle
-   # TODO spektrilaskenta, esim. fft ja oktaavisuodatus
-    return np.zeros(len(taajuudet))
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 u249_sweep_mikki_vaste = paras_vaste(u249_sweep_mikki, True)
 kaytava_sweep_mikki_vaste = paras_vaste(kaytava_sweep_mikki, True)
@@ -162,35 +145,3 @@ for i in range(4):
 akselit[3].set_xlabel("aika (s)")
 fig.tight_layout()
 fig.savefig("kuvat/impulssivasteet.png", dpi=150)
-
-
-
-#taajuussisältö
-# 500 taajuutta väliltä 20 Hz - 20 kHz logaritmisesti 
-# ei ny tiiä miltä 500 näyttää et voi muuttaa jos saatais se taajuussisältö laskettua
-taajuudet = np.logspace(np.log10(20), np.log10(20000), 500)
-
-fig, akselit = plt.subplots(2, 1, figsize=(8, 7), sharex=True, sharey=True)
-
-# huone U249
-akselit[0].plot(taajuudet, laske_spektri(u249_sweep_mikki_vaste, taajuudet), label="sweep (ECM8000)")
-akselit[0].plot(taajuudet, laske_spektri(u249_pallo_mikki_vaste, taajuudet), label="ilmapallo (ECM8000)")
-akselit[0].set_title("Taajuussisältö: U249 (1/3-oktaavidBitus)")
-
-# käytävä
-akselit[1].plot(taajuudet, laske_spektri(kaytava_sweep_mikki_vaste, taajuudet), label="sweep (ECM8000)")
-akselit[1].plot(taajuudet, laske_spektri(kaytava_pallo_mikki_vaste, taajuudet), label="ilmapallo (ECM8000)")
-akselit[1].set_title("Taajuussisältö: käytävä (1/3-oktaavidBitus)")
-
-
-for ax in akselit:
-    ax.set_xscale("log")  
-    ax.set_ylabel("dB")
-    ax.set_xlim(20, 20000)
-    ax.grid(True, which="both")
-    ax.legend()
-
-akselit[1].set_xlabel("taajuus (Hz)")
-fig.tight_layout()
-fig.savefig("kuvat/taajuussisalto.png", dpi=150)
-
