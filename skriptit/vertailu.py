@@ -119,9 +119,9 @@ kaytava_sweep_puhelin_vaste = paras_vaste(kaytava_sweep_puhelin, True)
 # impulssivasteet desibeleinä
 kuvaajat = [
     (u249_sweep_mikki_vaste, "Impulssivaste: U249, sweep (ECM8000)"),
-    (u249_pallo_puhelin_vaste, "Impulssivaste: U249, ilmapallo (iPhone 15)"),
+    (u249_pallo_mikki_vaste, "Impulssivaste: U249, ilmapallo (ECM8000)"),
     (kaytava_sweep_mikki_vaste, "Impulssivaste: käytävä, sweep (ECM8000)"),
-    (kaytava_pallo_puhelin_vaste, "Impulssivaste: käytävä, ilmapallo (iPhone 15)"),
+    (kaytava_pallo_mikki_vaste, "Impulssivaste: käytävä, ilmapallo (ECM8000)"),
 ]
 
 fig, akselit = plt.subplots(4, 1, figsize=(8, 10), sharex=True, sharey=True) #samat mitat
