@@ -7,8 +7,6 @@ __pycache__/
 sweep/käänteissuodin.npy
 # dekonvoluutio_sweep.py ja ilmapallo.py
 aanet/vasteet/
-# muunna_puhelin.py (.m4a -> .wav)
-aanet/aanitys/puhelin/*.wav
 
 
 # käyttöjärjestelmän ja editorin roskat

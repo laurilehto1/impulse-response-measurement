@@ -5,16 +5,16 @@ import matplotlib.pyplot as plt
 import os
 
 tiedostot = [
-    "aanet/aanitys/03-U249 Ilmapallo Pos 1-261119_1517.wav",
-    "aanet/aanitys/05-U249 Ilmapallo Pos 2-261119_1522.wav",
-    "aanet/aanitys/07-U249 Ilmapallo Pos 3-261119_1526.wav",
-    "aanet/aanitys/09-Käytävä Ilmapallo Pos 1-261119_1541.wav",
-    "aanet/aanitys/11-Käytävä Ilmapallo Pos 2-261119_1546.wav",
-    "aanet/aanitys/puhelin/Ilmpalllo u249, puhelin 1.wav",
-    "aanet/aanitys/puhelin/Ilmapallo u249, Puhelin 2.wav",
-    "aanet/aanitys/puhelin/Ilmapallo u249, puhelin 3.wav",
-    "aanet/aanitys/puhelin/Ilmapallo käytävä 1.wav",
-    "aanet/aanitys/puhelin/Ilmapallo käytävä 2.wav",
+    "aanet/aanitys/u249_ilmapallo_pos1_mikki.wav",
+    "aanet/aanitys/u249_ilmapallo_pos2_mikki.wav",
+    "aanet/aanitys/u249_ilmapallo_pos3_mikki.wav",
+    "aanet/aanitys/kaytava_ilmapallo_pos1_mikki.wav",
+    "aanet/aanitys/kaytava_ilmapallo_pos2_mikki.wav",
+    "aanet/aanitys/puhelin/u249_ilmapallo_pos1_puhelin.wav",
+    "aanet/aanitys/puhelin/u249_ilmapallo_pos2_puhelin.wav",
+    "aanet/aanitys/puhelin/u249_ilmapallo_pos3_puhelin.wav",
+    "aanet/aanitys/puhelin/kaytava_ilmapallo_pos1_puhelin.wav",
+    "aanet/aanitys/puhelin/kaytava_ilmapallo_pos2_puhelin.wav",
 ]
 
 fs = 48000   #sama taajuus kuin sweepin vasteissa

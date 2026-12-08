@@ -5,16 +5,16 @@ import matplotlib.pyplot as plt
 import os
 
 tiedostot = [
-    "aanet/aanitys/02-U249 Sweep Pos 1-2.wav",
-    "aanet/aanitys/04-U249 Sweep Pos 2-261119_1521.wav",
-    "aanet/aanitys/06-U249 Sweep Pos 3-261119_1525.wav",
-    "aanet/aanitys/08-Käytävä Sweep Pos 1-261119_1539.wav",
-    "aanet/aanitys/10-Käytävä Sweep Pos 2-261119_1545.wav",
-    "aanet/aanitys/puhelin/Sinisweep u249, puhelin 1.wav",
-    "aanet/aanitys/puhelin/Sinisweep u249, puhelin 2.wav",
-    "aanet/aanitys/puhelin/Sinisweep u249, puhelin 3.wav",
-    "aanet/aanitys/puhelin/Sini käytävä puhelin 1.wav",
-    "aanet/aanitys/puhelin/Sini käytävä 2.wav",
+    "aanet/aanitys/u249_sweep_pos1_mikki.wav",
+    "aanet/aanitys/u249_sweep_pos2_mikki.wav",
+    "aanet/aanitys/u249_sweep_pos3_mikki.wav",
+    "aanet/aanitys/kaytava_sweep_pos1_mikki.wav",
+    "aanet/aanitys/kaytava_sweep_pos2_mikki.wav",
+    "aanet/aanitys/puhelin/u249_sweep_pos1_puhelin.wav",
+    "aanet/aanitys/puhelin/u249_sweep_pos2_puhelin.wav",
+    "aanet/aanitys/puhelin/u249_sweep_pos3_puhelin.wav",
+    "aanet/aanitys/puhelin/kaytava_sweep_pos1_puhelin.wav",
+    "aanet/aanitys/puhelin/kaytava_sweep_pos2_puhelin.wav",
 ]
 
 fs = 48000   #sweepin ja filtterin taajuus
