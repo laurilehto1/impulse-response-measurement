@@ -3,6 +3,8 @@ from scipy.io import wavfile
 from scipy.signal import resample_poly, fftconvolve
 import matplotlib.pyplot as plt
 import os
+# kansio vasteille, jos sitä ei ole
+os.makedirs("aanet/vasteet", exist_ok=True)  
 
 tiedostot = [
     "aanet/aanitys/u249_sweep_pos1_mikki.wav",
