@@ -31,7 +31,14 @@ for tiedosto in tiedostot:
     
     huippu = np.argmax(np.abs(full))
     start = max(0, huippu - 100)
+    start_full = max(0, huippu - 20000) #sisällytetään negatiivinen aika sinipyyhkäisyjen tarkastelemiseen.
+    
     vaste = full[start : huippu + int(2 * fs)]   # 2s häntä
     vaste = vaste / np.max(np.abs(vaste))
+    
+    vaste_full = full[start_full : huippu + int(2 * fs)]   # 2s häntä
+    vaste_full = vaste_full / np.max(np.abs(vaste))
 
     wavfile.write("aanet/vasteet/vaste_" + os.path.basename(tiedosto), fs, vaste.astype(np.float32))
+    np.save("aanet/vasteet/vaste_" + os.path.basename(tiedosto).replace(".wav", "") + "_full", vaste_full)
+    
